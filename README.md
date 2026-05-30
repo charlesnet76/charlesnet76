@@ -16,6 +16,7 @@ Full-stack developer with a data engineering backbone — PostgreSQL schema desi
 Currently building production-grade systems:
 - 🔧 **Multi-tenant FinTech data pipeline** — Go, PostgreSQL, Kubernetes, GitHub Actions, Claude API
 - 🔐 **SaaS Auth API** — JWT refresh token rotation, RBAC, Node.js, Express, Docker
+- 📊 **Observability stack** — Prometheus metrics scraping + Grafana dashboards on Kubernetes
 - 🏙️ **City Events Platform** — led backend architecture from scratch
 
 Detail-oriented about the things that matter: schema normalization, query performance, CI/CD reliability, and clean API contracts. Thrives in remote-first async teams and genuinely curious about how the full payments stack works.
@@ -33,6 +34,7 @@ Detail-oriented about the things that matter: schema normalization, query perfor
 | **Backend** | Node.js · Python · Go |
 | **Database** | PostgreSQL · dbt · SQL |
 | **DevOps** | Docker · GitHub Actions · Azure · Kubernetes |
+| **Observability** | Prometheus · Grafana · PromQL |
 | **Cloud** | Azure · Railway · GitHub Pages |
 | **Frontend** | React · Recharts |
 | **Practices** | Agile · SDLC · REST API design · CI/CD |
@@ -51,8 +53,8 @@ Detail-oriented about the things that matter: schema normalization, query perfor
 - GitHub Actions CI/CD with secrets scanning
 - Expressive v1 API — `GET /health` · `GET /ready` · `GET /v1/version`
 
-### 📊 FinTech Data Pipeline
-> End-to-end data engineering pipeline — ingestion, transformation, analytics, and AI insights.
+### 📊 FinTech SaaS Pipeline
+> End-to-end data engineering pipeline with Go microservices, monitoring, and AI insights.
 
 [![GitHub](https://img.shields.io/badge/GitHub-repo-181717?style=flat-square&logo=github)](https://github.com/charlesnet76/fintech-saas-pipeline)
 
@@ -60,11 +62,27 @@ Detail-oriented about the things that matter: schema normalization, query perfor
 - Go microservices — auth, AI insights via Claude API, analytics gateway
 - React dashboard — revenue trends, category breakdown, province analysis
 - Multi-tenant SaaS architecture with Row Level Security
+- **Prometheus + Grafana** monitoring stack on Kubernetes — real-time pod metrics, PromQL queries, resource dashboards
 
 ### 🌐 Portfolio
 > Personal portfolio showcasing projects, tech stack, and engineering background.
 
 [![Visit](https://img.shields.io/badge/Visit-charlesnet76.github.io-0A66C2?style=flat-square&logo=github)](https://charlesnet76.github.io)
+
+---
+
+## Observability Stack
+
+```
+Kubernetes (Docker Desktop)
+├── fintech-saas namespace
+│   ├── auth-service   → running · monitored
+│   ├── ai-service     → running · monitored
+│   └── postgres       → running · monitored
+└── monitoring namespace
+    ├── Prometheus     → scrapes all pods every 15s
+    └── Grafana        → dashboards · PromQL · resource usage
+```
 
 ---
 
