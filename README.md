@@ -16,8 +16,8 @@ Full-stack developer with a data engineering backbone — PostgreSQL schema desi
 Currently building production-grade systems:
 - 🔧 **Multi-tenant FinTech data pipeline** — Go, PostgreSQL, Kubernetes, GitHub Actions, Claude API
 - 🔐 **SaaS Auth API** — JWT refresh token rotation, RBAC, Node.js, Express, Docker
-- 📊 **Observability stack** — Prometheus metrics scraping + Grafana dashboards on Kubernetes
-- 🏙️ **City Events Platform** — led backend architecture from scratch
+- 📊 **Observability stack** — Prometheus metrics + Grafana dashboards on Kubernetes
+- ☁️ **Azure Container Apps deployment** — ACR, Container Apps, Terraform IaC
 
 Detail-oriented about the things that matter: schema normalization, query performance, CI/CD reliability, and clean API contracts. Thrives in remote-first async teams and genuinely curious about how the full payments stack works.
 
@@ -54,15 +54,15 @@ Detail-oriented about the things that matter: schema normalization, query perfor
 - Expressive v1 API — `GET /health` · `GET /ready` · `GET /v1/version`
 
 ### 📊 FinTech SaaS Pipeline
-> End-to-end data engineering pipeline with Go microservices, monitoring, and AI insights.
+> End-to-end data engineering pipeline with Go microservices, observability, and AI insights.
 
 [![GitHub](https://img.shields.io/badge/GitHub-repo-181717?style=flat-square&logo=github)](https://github.com/charlesnet76/fintech-saas-pipeline)
 
 - PostgreSQL + dbt (5 models · 16 tests · all passing)
-- Go microservices — auth, AI insights via Claude API, analytics gateway
+- Go microservices — auth, AI insights via Claude API, CSV upload pipeline
 - React dashboard — revenue trends, category breakdown, province analysis
 - Multi-tenant SaaS architecture with Row Level Security
-- **Prometheus + Grafana** monitoring stack on Kubernetes — real-time pod metrics, PromQL queries, resource dashboards
+- **Prometheus + Grafana** on Kubernetes — real-time PromQL metrics
 
 ### 🌐 Portfolio
 > Personal portfolio showcasing projects, tech stack, and engineering background.
@@ -71,17 +71,35 @@ Detail-oriented about the things that matter: schema normalization, query perfor
 
 ---
 
+## Certifications & Training
+
+| Credential | Issuer | Year |
+|-----------|--------|------|
+| ☁️ **Microsoft Certified: Azure Fundamentals** (AZ-900) | Microsoft | 2023 |
+| 📊 **IBM Data Analyst Professional Certificate** (9 courses) | IBM / Coursera | 2023 |
+| 🐍 **IBM Python for Data Science and AI** | IBM / Coursera | 2023 |
+| 📈 **IBM Data Analysis with Python** | IBM / Coursera | 2023 |
+| 🐍 **PCAP: Programming Essentials in Python** | Cisco / OpenEDG | 2021 |
+| 🔧 **Google IT Support Professional Certificate** (5 courses) | Google / Coursera | 2023 |
+| 🎓 **NPower Canada** — Software Dev · Azure · Python · DevOps · Agile · SDLC · SQL · Data Analysis | NPower Canada | 2023 |
+| 🏛️ **Administrative Technology** — Professional Development Certificate | University of Victoria | 2022 |
+| 🇨🇴 **Misión TIC 2022** — Python · Java · Software Development (600 hrs) | Colombia MinTIC | 2021 |
+| 🔴 **Red Hat Sales Specialist** — Cloud Infrastructure | Red Hat | 2019 |
+
+---
+
 ## Observability Stack
 
 ```
-Kubernetes (Docker Desktop)
+Kubernetes (Docker Desktop / Azure Container Apps)
 ├── fintech-saas namespace
-│   ├── auth-service   → running · monitored
-│   ├── ai-service     → running · monitored
-│   └── postgres       → running · monitored
+│   ├── auth-service   → /metrics → Prometheus ✅
+│   ├── ai-service     → Claude API integration ✅
+│   ├── pipeline-service → CSV upload + ingestion ✅
+│   └── postgres       → multi-tenant + RLS ✅
 └── monitoring namespace
     ├── Prometheus     → scrapes all pods every 15s
-    └── Grafana        → dashboards · PromQL · resource usage
+    └── Grafana        → PromQL dashboards · resource usage
 ```
 
 ---
